@@ -1,7 +1,7 @@
 {
-  "lauf": 417,
-  "ende_utc": "2026-12-15T13:58:30Z",
+  "lauf": 418,
+  "ende_utc": "2026-12-15T18:29:15Z",
   "ergebnis": "gestoppt",
-  "letzter_commit": "6cf7850a02e2c122110110a519b0b615a7f7257a",
-  "lauf_url": "https://github.com/spectatormc/ultimate/actions/runs/49557039606"
+  "letzter_commit": "9295c00b30a04fa7aa7b524f04e4a6001d7957f3",
+  "lauf_url": "https://github.com/spectatormc/ultimate/actions/runs/49615418055"
 }
